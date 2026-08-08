@@ -40,6 +40,11 @@
       "frequency": 924200000.0,
       "mode": 1
     },
+    "CH 9": {
+      "bandwidth": 160000.0,
+      "frequency": 924700000.0,
+      "mode": 1
+    },
     "CH10": {
       "bandwidth": 200000.0,
       "frequency": 925900000.0,
@@ -58,6 +63,21 @@
     "CHA3": {
       "bandwidth": 200000.0,
       "frequency": 926700000.0,
+      "mode": 1
+    },
+    "P CH 1": {
+      "bandwidth": 160000.0,
+      "frequency": 923800000.0,
+      "mode": 1
+    },
+    "P CH 2": {
+      "bandwidth": 160000.0,
+      "frequency": 924500000.0,
+      "mode": 1
+    },
+    "P CH 3": {
+      "bandwidth": 160000.0,
+      "frequency": 925600000.0,
       "mode": 1
     }
   }

@@ -43,9 +43,9 @@ Pulse Party (3CH)
 
 | Channel | Frequency | Colour    |
 | ------- | --------- | --------- |
-| 1       | 923.825   | Blue      |
-| 2       | 924.525   | Red       |
-| 3       | 925.600   | Green     |
+| 1       | 923.8 MHz | Blue      |
+| 2       | 924.5 MHz | Red       |
+| 3       | 925.6 MHz | Green     |
 
 There's SDR++ bookmarks for this channel plan in defcon-headphones.json
 
