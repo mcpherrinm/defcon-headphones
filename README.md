@@ -5,7 +5,13 @@ talks in the same aread, fixing some of the audio problems previous years had.
 
 ## The Headphones
 
-I think they're the Ultra2 900 (13CH) - Silent Disco Headphone
+I think they're using multiple different models:
+
+Most seem to be:
+
+Ultra2 900 (13CH) - Silent Disco Headphone
+
+Pulse Party (3CH) - Silent Disco Headphone
 
 https://www.quietevents.ca/pages/compare-home-headphones
 
@@ -14,6 +20,8 @@ https://www.quietevents.ca/pages/compare-home-headphones
 They're using FM radio in the 920-926 Mhz unlicensed band.
 
 The channels from the above website match what I can recieve:
+
+Ultra2 900:
 
 | Channel | Frequency | Colour    |
 | ------- | --------- | --------- |
@@ -30,6 +38,14 @@ The channels from the above website match what I can recieve:
 | 9       | 924.7 MHz | Pink      |
 | 10      | 925.9 MHz | Mint      |
 | A3      | 926.7 MHz | Green     |
+
+Pulse Party (3CH)
+
+| Channel | Frequency | Colour    |
+| ------- | --------- | --------- |
+| 1       | 923.825   | Blue      |
+| 2       | 924.525   | Red       |
+| 3       | 925.600   | Green     |
 
 There's SDR++ bookmarks for this channel plan in defcon-headphones.json
 
