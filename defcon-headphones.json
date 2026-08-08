@@ -1,0 +1,64 @@
+{
+  "bookmarks": {
+    "CH 1": {
+      "bandwidth": 200000.0,
+      "frequency": 920100000.0,
+      "mode": 1
+    },
+    "CH 2": {
+      "bandwidth": 200000.0,
+      "frequency": 920700000.0,
+      "mode": 1
+    },
+    "CH 3": {
+      "bandwidth": 200000.0,
+      "frequency": 921200000.0,
+      "mode": 1
+    },
+    "CH 4": {
+      "bandwidth": 200000.0,
+      "frequency": 921900000.0,
+      "mode": 1
+    },
+    "CH 5": {
+      "bandwidth": 200000.0,
+      "frequency": 922300000.0,
+      "mode": 1
+    },
+    "CH 6": {
+      "bandwidth": 200000.0,
+      "frequency": 922800000.0,
+      "mode": 1
+    },
+    "CH 7": {
+      "bandwidth": 200000.0,
+      "frequency": 923400000.0,
+      "mode": 1
+    },
+    "CH 8": {
+      "bandwidth": 200000.0,
+      "frequency": 924200000.0,
+      "mode": 1
+    },
+    "CH10": {
+      "bandwidth": 200000.0,
+      "frequency": 925900000.0,
+      "mode": 1
+    },
+    "CHA1": {
+      "bandwidth": 200000.0,
+      "frequency": 920500000.0,
+      "mode": 1
+    },
+    "CHA2": {
+      "bandwidth": 200000.0,
+      "frequency": 922400000.0,
+      "mode": 1
+    },
+    "CHA3": {
+      "bandwidth": 200000.0,
+      "frequency": 926700000.0,
+      "mode": 1
+    }
+  }
+}
