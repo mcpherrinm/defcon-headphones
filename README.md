@@ -1,6 +1,6 @@
-# DEFCON Headphones
+# DEFCON 34 (2026) Headphones
 
-This year at DEFCON, they're using "Quiet Event" headphones to have multiple
+This year at DEFCON 34, they're using "Quiet Event" headphones to have multiple
 talks in the same aread, fixing some of the audio problems previous years had.
 
 ## The Headphones
